@@ -6,8 +6,6 @@ import numpy as np
 from datetime import datetime, timedelta
 
 bucket_name = "datahwlkr"
-aws_access_key_id = "AKIAVQY62OVFNC4E2DNJ"
-aws_secret_access_key = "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"
 region_name = "us-east-1"
 
 def generate_random_rates(start_date, end_date, start_rate):
